@@ -42,6 +42,19 @@
         texto.Text = "Texto alterado pelo codigo"
         texto.TextAlign = HorizontalAlignment.Right
 
+        'Operação logica
+        Dim resultado As Boolean
+        resultado = (1 = 1) And (2 = 2)
+        MsgBox(resultado)
+        resultado = (1 = 1) And (2 = 3)
+        MsgBox(resultado)
+
+        'Colocando o Checkbox da Calculadora marcado inicialmente
+        rdbDiv.Checked = True
+
+        'CHECKBOX
+        Dim rock, reggae, funk, classico As Boolean
+
 
 
     End Sub
@@ -60,5 +73,52 @@
 
     Private Sub Button1_Click(sender As Object, e As EventArgs) Handles Button1.Click
         Me.Close()
+    End Sub
+
+    Private Sub Button2_Click(sender As Object, e As EventArgs) Handles Button2.Click
+        'Condicional
+        Dim number1, number2 As Integer
+        number1 = textNum1.Text
+        number2 = textNum2.Text
+        If (number1 > number2) Then
+            MsgBox("Numero 1 maior que numero 2")
+        ElseIf (number1 = number2) Then
+            MsgBox("Numero 1 igual ao numero 2")
+        ElseIf (number1 < number2) Then
+            MsgBox("Numero 1 menor que numero 2")
+        End If
+    End Sub
+
+
+    Private Sub Button3_Click(sender As Object, e As EventArgs) Handles Button3.Click
+        'Verifica a existencia de uma palavra num componente de texto
+        If (txtPalavraOculta.Text.Contains("Agosto")) Then
+            MsgBox("A frase contem a palavra Agosto")
+        Else
+            MsgBox("A frase NAO contem a palavra Agosto")
+        End If
+
+    End Sub
+
+    Private Sub Button4_Click(sender As Object, e As EventArgs) Handles Button4.Click
+        Dim n1, n2 As Integer
+        Dim resultado As Double
+
+        n1 = txtNum1.Text
+        n2 = txtNum2.Text
+
+        ' Vericicar se o radiobutton esta selecionado
+        If (rdbSoma.Checked = True) Then
+            resultado = n1 + n2
+        ElseIf (rdbSubtracao.Checked = True) Then
+            resultado = n1 - n2
+        ElseIf (rdbMult.Checked = True) Then
+            resultado = n1 * n2
+        ElseIf (rdbDiv.Checked = True) Then
+            resultado = n1 / n2
+        End If
+
+        MsgBox("O Resultado da operação é :" + resultado)
+
     End Sub
 End Class
