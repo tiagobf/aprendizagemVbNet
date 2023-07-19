@@ -36,18 +36,19 @@ Partial Class Form1
         Me.Label1 = New System.Windows.Forms.Label()
         Me.Button3 = New System.Windows.Forms.Button()
         Me.GroupBox1 = New System.Windows.Forms.GroupBox()
-        Me.rdbSoma = New System.Windows.Forms.RadioButton()
-        Me.rdbSubtracao = New System.Windows.Forms.RadioButton()
-        Me.rdbMult = New System.Windows.Forms.RadioButton()
-        Me.rdbDiv = New System.Windows.Forms.RadioButton()
-        Me.txtNum1 = New System.Windows.Forms.TextBox()
-        Me.txtNum2 = New System.Windows.Forms.TextBox()
         Me.Button4 = New System.Windows.Forms.Button()
+        Me.txtNum2 = New System.Windows.Forms.TextBox()
+        Me.txtNum1 = New System.Windows.Forms.TextBox()
+        Me.rdbDiv = New System.Windows.Forms.RadioButton()
+        Me.rdbMult = New System.Windows.Forms.RadioButton()
+        Me.rdbSubtracao = New System.Windows.Forms.RadioButton()
+        Me.rdbSoma = New System.Windows.Forms.RadioButton()
         Me.Label2 = New System.Windows.Forms.Label()
         Me.ckRock = New System.Windows.Forms.CheckBox()
         Me.ckClassico = New System.Windows.Forms.CheckBox()
         Me.ckReggae = New System.Windows.Forms.CheckBox()
         Me.ckFunk = New System.Windows.Forms.CheckBox()
+        Me.btResponder = New System.Windows.Forms.Button()
         Me.GroupBox1.SuspendLayout()
         Me.SuspendLayout()
         '
@@ -178,38 +179,28 @@ Partial Class Form1
         Me.GroupBox1.TabStop = False
         Me.GroupBox1.Text = "Calc"
         '
-        'rdbSoma
+        'Button4
         '
-        Me.rdbSoma.AutoSize = True
-        Me.rdbSoma.Location = New System.Drawing.Point(7, 27)
-        Me.rdbSoma.Name = "rdbSoma"
-        Me.rdbSoma.Size = New System.Drawing.Size(68, 24)
-        Me.rdbSoma.TabIndex = 0
-        Me.rdbSoma.TabStop = True
-        Me.rdbSoma.Text = "Soma"
-        Me.rdbSoma.UseVisualStyleBackColor = True
+        Me.Button4.Location = New System.Drawing.Point(170, 98)
+        Me.Button4.Name = "Button4"
+        Me.Button4.Size = New System.Drawing.Size(125, 29)
+        Me.Button4.TabIndex = 6
+        Me.Button4.Text = "Executar"
+        Me.Button4.UseVisualStyleBackColor = True
         '
-        'rdbSubtracao
+        'txtNum2
         '
-        Me.rdbSubtracao.AutoSize = True
-        Me.rdbSubtracao.Location = New System.Drawing.Point(7, 52)
-        Me.rdbSubtracao.Name = "rdbSubtracao"
-        Me.rdbSubtracao.Size = New System.Drawing.Size(97, 24)
-        Me.rdbSubtracao.TabIndex = 1
-        Me.rdbSubtracao.TabStop = True
-        Me.rdbSubtracao.Text = "Subtração"
-        Me.rdbSubtracao.UseVisualStyleBackColor = True
+        Me.txtNum2.Location = New System.Drawing.Point(170, 59)
+        Me.txtNum2.Name = "txtNum2"
+        Me.txtNum2.Size = New System.Drawing.Size(125, 27)
+        Me.txtNum2.TabIndex = 5
         '
-        'rdbMult
+        'txtNum1
         '
-        Me.rdbMult.AutoSize = True
-        Me.rdbMult.Location = New System.Drawing.Point(7, 77)
-        Me.rdbMult.Name = "rdbMult"
-        Me.rdbMult.Size = New System.Drawing.Size(120, 24)
-        Me.rdbMult.TabIndex = 2
-        Me.rdbMult.TabStop = True
-        Me.rdbMult.Text = "Multiplicação"
-        Me.rdbMult.UseVisualStyleBackColor = True
+        Me.txtNum1.Location = New System.Drawing.Point(170, 26)
+        Me.txtNum1.Name = "txtNum1"
+        Me.txtNum1.Size = New System.Drawing.Size(125, 27)
+        Me.txtNum1.TabIndex = 4
         '
         'rdbDiv
         '
@@ -222,28 +213,38 @@ Partial Class Form1
         Me.rdbDiv.Text = "Divisão"
         Me.rdbDiv.UseVisualStyleBackColor = True
         '
-        'txtNum1
+        'rdbMult
         '
-        Me.txtNum1.Location = New System.Drawing.Point(170, 26)
-        Me.txtNum1.Name = "txtNum1"
-        Me.txtNum1.Size = New System.Drawing.Size(125, 27)
-        Me.txtNum1.TabIndex = 4
+        Me.rdbMult.AutoSize = True
+        Me.rdbMult.Location = New System.Drawing.Point(7, 77)
+        Me.rdbMult.Name = "rdbMult"
+        Me.rdbMult.Size = New System.Drawing.Size(120, 24)
+        Me.rdbMult.TabIndex = 2
+        Me.rdbMult.TabStop = True
+        Me.rdbMult.Text = "Multiplicação"
+        Me.rdbMult.UseVisualStyleBackColor = True
         '
-        'txtNum2
+        'rdbSubtracao
         '
-        Me.txtNum2.Location = New System.Drawing.Point(170, 59)
-        Me.txtNum2.Name = "txtNum2"
-        Me.txtNum2.Size = New System.Drawing.Size(125, 27)
-        Me.txtNum2.TabIndex = 5
+        Me.rdbSubtracao.AutoSize = True
+        Me.rdbSubtracao.Location = New System.Drawing.Point(7, 52)
+        Me.rdbSubtracao.Name = "rdbSubtracao"
+        Me.rdbSubtracao.Size = New System.Drawing.Size(97, 24)
+        Me.rdbSubtracao.TabIndex = 1
+        Me.rdbSubtracao.TabStop = True
+        Me.rdbSubtracao.Text = "Subtração"
+        Me.rdbSubtracao.UseVisualStyleBackColor = True
         '
-        'Button4
+        'rdbSoma
         '
-        Me.Button4.Location = New System.Drawing.Point(170, 98)
-        Me.Button4.Name = "Button4"
-        Me.Button4.Size = New System.Drawing.Size(125, 29)
-        Me.Button4.TabIndex = 6
-        Me.Button4.Text = "Executar"
-        Me.Button4.UseVisualStyleBackColor = True
+        Me.rdbSoma.AutoSize = True
+        Me.rdbSoma.Location = New System.Drawing.Point(7, 27)
+        Me.rdbSoma.Name = "rdbSoma"
+        Me.rdbSoma.Size = New System.Drawing.Size(68, 24)
+        Me.rdbSoma.TabIndex = 0
+        Me.rdbSoma.TabStop = True
+        Me.rdbSoma.Text = "Soma"
+        Me.rdbSoma.UseVisualStyleBackColor = True
         '
         'Label2
         '
@@ -294,11 +295,21 @@ Partial Class Form1
         Me.ckFunk.Text = "Funk"
         Me.ckFunk.UseVisualStyleBackColor = True
         '
+        'btResponder
+        '
+        Me.btResponder.Location = New System.Drawing.Point(17, 572)
+        Me.btResponder.Name = "btResponder"
+        Me.btResponder.Size = New System.Drawing.Size(94, 29)
+        Me.btResponder.TabIndex = 15
+        Me.btResponder.Text = "Responder"
+        Me.btResponder.UseVisualStyleBackColor = True
+        '
         'Form1
         '
         Me.AutoScaleDimensions = New System.Drawing.SizeF(8.0!, 20.0!)
         Me.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font
-        Me.ClientSize = New System.Drawing.Size(560, 578)
+        Me.ClientSize = New System.Drawing.Size(560, 616)
+        Me.Controls.Add(Me.btResponder)
         Me.Controls.Add(Me.ckFunk)
         Me.Controls.Add(Me.ckReggae)
         Me.Controls.Add(Me.ckClassico)
@@ -353,4 +364,5 @@ Partial Class Form1
     Friend WithEvents ckClassico As CheckBox
     Friend WithEvents ckReggae As CheckBox
     Friend WithEvents ckFunk As CheckBox
+    Friend WithEvents btResponder As Button
 End Class
