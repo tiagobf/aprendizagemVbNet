@@ -1,4 +1,40 @@
 ﻿Public Class Form1
+
+#Region "Funcoes"
+
+    'Procedimento nao retorna valor
+    Sub Saudacao()
+        MsgBox("Funcao sem parametro. Ola!")
+    End Sub
+
+    'Funcao sem parametro retornando valor
+    Function retonarUmValor()
+        Dim saudacao As String
+        saudacao = "Ola tudo bom"
+        Return saudacao
+    End Function
+
+    'Funcao com parametro por valor
+    Private Sub funcaoporValor(ByVal variavel As String)
+        MsgBox(variavel)
+        variavel = "Novo valor para a variavel passada"
+        MsgBox(variavel)
+    End Sub
+
+
+
+    'Funcao com parametro por referencia
+    Private Sub funcaoporReferencia(ByRef variavel As String)
+        MsgBox(variavel)
+        variavel = "valor modificado"
+        MsgBox(variavel)
+    End Sub
+
+
+#End Region'Funcoes
+
+
+
     Private Sub Form1_Load(sender As Object, e As EventArgs) Handles MyBase.Load
 
         Dim inteirio As Integer = 1
@@ -75,6 +111,23 @@
         '    x1 += 1
         'Loop While x1 < 3
 #End Region 'EXEMPLO DO WHILE
+
+#Region "Estudo de funcoes aula 18"
+        Dim varX1 As String
+        varX1 = "Texto Passado"
+        'Variavel passada 
+        funcaoporValor(varX1)
+        'Continua com valor antes de passar para funcao
+        MsgBox(varX1)
+
+
+        Dim varX2 As String
+        varX2 = "Texto 2 Passado"
+        'Variavel passada 
+        funcaoporReferencia(varX2)
+        'Valor da variavel alterado apos passar pela funcao
+        MsgBox(varX2)
+#End Region
 
 
     End Sub
@@ -181,4 +234,63 @@
 
 
     End Sub
+
+    Private Sub btExecutar2_Click(sender As Object, e As EventArgs) Handles btExecutar2.Click
+        Dim n1, n2 As Integer
+        Dim operacao As Double
+        Dim opc As String
+        If rdbSoma.Checked = True Then
+            opc = "Soma"
+        End If
+        If rdbSubtracao.Checked = True Then
+            opc = "Subtrair"
+        End If
+        If rdbMult.Checked = True Then
+            opc = "Multiplicar"
+        End If
+        If rdbDiv.Checked = True Then
+            opc = "Dividir"
+        End If
+
+        n1 = txtNum1.Text
+        n2 = txtNum2.Text
+
+        Select Case opc
+            Case "Somar"
+                operacao = n1 + n2
+            Case "Subtrair"
+                operacao = n1 - n2
+            Case "Multiplicar"
+                operacao = n1 * n2
+            Case "Dividir"
+                operacao = n1 / n2
+            Case Else
+                MsgBox("Não selecionou a operaçõ")
+                Exit Sub
+        End Select
+
+        MsgBox("A operação tem como resultado :" + operacao.ToString)
+
+    End Sub
+
+    Private Sub Form2ToolStripMenuItem_Click(sender As Object, e As EventArgs) Handles Form2ToolStripMenuItem.Click
+        Form2.ShowDialog()
+    End Sub
+
+    Private Sub SairToolStripMenuItem_Click(sender As Object, e As EventArgs) Handles SairToolStripMenuItem.Click
+        Me.Close()
+    End Sub
+
+    Private Sub Button5_Click(sender As Object, e As EventArgs) Handles Button5.Click
+        Dim ola As String
+        ola = retonarUmValor()
+        MsgBox(ola)
+    End Sub
+
+    Private Sub Form3ToolStripMenuItem_Click(sender As Object, e As EventArgs) Handles Form3ToolStripMenuItem.Click
+        Form3.ShowDialog()
+    End Sub
+
+
+
 End Class

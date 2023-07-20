@@ -36,6 +36,7 @@ Partial Class Form1
         Me.Label1 = New System.Windows.Forms.Label()
         Me.Button3 = New System.Windows.Forms.Button()
         Me.GroupBox1 = New System.Windows.Forms.GroupBox()
+        Me.btExecutar2 = New System.Windows.Forms.Button()
         Me.Button4 = New System.Windows.Forms.Button()
         Me.txtNum2 = New System.Windows.Forms.TextBox()
         Me.txtNum1 = New System.Windows.Forms.TextBox()
@@ -49,13 +50,23 @@ Partial Class Form1
         Me.ckReggae = New System.Windows.Forms.CheckBox()
         Me.ckFunk = New System.Windows.Forms.CheckBox()
         Me.btResponder = New System.Windows.Forms.Button()
+        Me.MenuStrip1 = New System.Windows.Forms.MenuStrip()
+        Me.ArquivoToolStripMenuItem = New System.Windows.Forms.ToolStripMenuItem()
+        Me.NovoToolStripMenuItem = New System.Windows.Forms.ToolStripMenuItem()
+        Me.AbrirToolStripMenuItem = New System.Windows.Forms.ToolStripMenuItem()
+        Me.Form2ToolStripMenuItem = New System.Windows.Forms.ToolStripMenuItem()
+        Me.Form3ToolStripMenuItem = New System.Windows.Forms.ToolStripMenuItem()
+        Me.EncerrarToolStripMenuItem = New System.Windows.Forms.ToolStripMenuItem()
+        Me.SairToolStripMenuItem = New System.Windows.Forms.ToolStripMenuItem()
+        Me.Button5 = New System.Windows.Forms.Button()
         Me.GroupBox1.SuspendLayout()
+        Me.MenuStrip1.SuspendLayout()
         Me.SuspendLayout()
         '
         'etiqueta
         '
         Me.etiqueta.AutoSize = True
-        Me.etiqueta.Location = New System.Drawing.Point(10, 9)
+        Me.etiqueta.Location = New System.Drawing.Point(12, 44)
         Me.etiqueta.Name = "etiqueta"
         Me.etiqueta.Size = New System.Drawing.Size(116, 20)
         Me.etiqueta.TabIndex = 0
@@ -63,7 +74,7 @@ Partial Class Form1
         '
         'texto
         '
-        Me.texto.Location = New System.Drawing.Point(132, 6)
+        Me.texto.Location = New System.Drawing.Point(134, 41)
         Me.texto.Name = "texto"
         Me.texto.Size = New System.Drawing.Size(321, 27)
         Me.texto.TabIndex = 1
@@ -71,7 +82,7 @@ Partial Class Form1
         '
         'btnUm
         '
-        Me.btnUm.Location = New System.Drawing.Point(12, 32)
+        Me.btnUm.Location = New System.Drawing.Point(14, 74)
         Me.btnUm.Name = "btnUm"
         Me.btnUm.Size = New System.Drawing.Size(94, 29)
         Me.btnUm.TabIndex = 2
@@ -165,6 +176,7 @@ Partial Class Form1
         '
         'GroupBox1
         '
+        Me.GroupBox1.Controls.Add(Me.btExecutar2)
         Me.GroupBox1.Controls.Add(Me.Button4)
         Me.GroupBox1.Controls.Add(Me.txtNum2)
         Me.GroupBox1.Controls.Add(Me.txtNum1)
@@ -172,12 +184,21 @@ Partial Class Form1
         Me.GroupBox1.Controls.Add(Me.rdbMult)
         Me.GroupBox1.Controls.Add(Me.rdbSubtracao)
         Me.GroupBox1.Controls.Add(Me.rdbSoma)
-        Me.GroupBox1.Location = New System.Drawing.Point(10, 314)
+        Me.GroupBox1.Location = New System.Drawing.Point(11, 297)
         Me.GroupBox1.Name = "GroupBox1"
-        Me.GroupBox1.Size = New System.Drawing.Size(308, 145)
+        Me.GroupBox1.Size = New System.Drawing.Size(308, 169)
         Me.GroupBox1.TabIndex = 9
         Me.GroupBox1.TabStop = False
         Me.GroupBox1.Text = "Calc"
+        '
+        'btExecutar2
+        '
+        Me.btExecutar2.Location = New System.Drawing.Point(170, 133)
+        Me.btExecutar2.Name = "btExecutar2"
+        Me.btExecutar2.Size = New System.Drawing.Size(125, 29)
+        Me.btExecutar2.TabIndex = 7
+        Me.btExecutar2.Text = "Executar 2"
+        Me.btExecutar2.UseVisualStyleBackColor = True
         '
         'Button4
         '
@@ -304,11 +325,75 @@ Partial Class Form1
         Me.btResponder.Text = "Responder"
         Me.btResponder.UseVisualStyleBackColor = True
         '
+        'MenuStrip1
+        '
+        Me.MenuStrip1.ImageScalingSize = New System.Drawing.Size(20, 20)
+        Me.MenuStrip1.Items.AddRange(New System.Windows.Forms.ToolStripItem() {Me.ArquivoToolStripMenuItem, Me.SairToolStripMenuItem})
+        Me.MenuStrip1.Location = New System.Drawing.Point(0, 0)
+        Me.MenuStrip1.Name = "MenuStrip1"
+        Me.MenuStrip1.Size = New System.Drawing.Size(560, 28)
+        Me.MenuStrip1.TabIndex = 16
+        Me.MenuStrip1.Text = "MenuStrip1"
+        '
+        'ArquivoToolStripMenuItem
+        '
+        Me.ArquivoToolStripMenuItem.DropDownItems.AddRange(New System.Windows.Forms.ToolStripItem() {Me.NovoToolStripMenuItem, Me.AbrirToolStripMenuItem, Me.EncerrarToolStripMenuItem})
+        Me.ArquivoToolStripMenuItem.Name = "ArquivoToolStripMenuItem"
+        Me.ArquivoToolStripMenuItem.Size = New System.Drawing.Size(75, 24)
+        Me.ArquivoToolStripMenuItem.Text = "Arquivo"
+        '
+        'NovoToolStripMenuItem
+        '
+        Me.NovoToolStripMenuItem.Name = "NovoToolStripMenuItem"
+        Me.NovoToolStripMenuItem.Size = New System.Drawing.Size(224, 26)
+        Me.NovoToolStripMenuItem.Text = "&Novo"
+        '
+        'AbrirToolStripMenuItem
+        '
+        Me.AbrirToolStripMenuItem.DropDownItems.AddRange(New System.Windows.Forms.ToolStripItem() {Me.Form2ToolStripMenuItem, Me.Form3ToolStripMenuItem})
+        Me.AbrirToolStripMenuItem.Name = "AbrirToolStripMenuItem"
+        Me.AbrirToolStripMenuItem.Size = New System.Drawing.Size(224, 26)
+        Me.AbrirToolStripMenuItem.Text = "A&brir"
+        '
+        'Form2ToolStripMenuItem
+        '
+        Me.Form2ToolStripMenuItem.Name = "Form2ToolStripMenuItem"
+        Me.Form2ToolStripMenuItem.Size = New System.Drawing.Size(251, 26)
+        Me.Form2ToolStripMenuItem.Text = "Form2"
+        '
+        'Form3ToolStripMenuItem
+        '
+        Me.Form3ToolStripMenuItem.Name = "Form3ToolStripMenuItem"
+        Me.Form3ToolStripMenuItem.Size = New System.Drawing.Size(251, 26)
+        Me.Form3ToolStripMenuItem.Text = "Form3 (Click e keypress)"
+        '
+        'EncerrarToolStripMenuItem
+        '
+        Me.EncerrarToolStripMenuItem.Name = "EncerrarToolStripMenuItem"
+        Me.EncerrarToolStripMenuItem.Size = New System.Drawing.Size(224, 26)
+        Me.EncerrarToolStripMenuItem.Text = "Ence&rrar"
+        '
+        'SairToolStripMenuItem
+        '
+        Me.SairToolStripMenuItem.Name = "SairToolStripMenuItem"
+        Me.SairToolStripMenuItem.Size = New System.Drawing.Size(48, 24)
+        Me.SairToolStripMenuItem.Text = "Sair"
+        '
+        'Button5
+        '
+        Me.Button5.Location = New System.Drawing.Point(114, 74)
+        Me.Button5.Name = "Button5"
+        Me.Button5.Size = New System.Drawing.Size(94, 29)
+        Me.Button5.TabIndex = 17
+        Me.Button5.Text = "Saudacao 2"
+        Me.Button5.UseVisualStyleBackColor = True
+        '
         'Form1
         '
         Me.AutoScaleDimensions = New System.Drawing.SizeF(8.0!, 20.0!)
         Me.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font
         Me.ClientSize = New System.Drawing.Size(560, 616)
+        Me.Controls.Add(Me.Button5)
         Me.Controls.Add(Me.btResponder)
         Me.Controls.Add(Me.ckFunk)
         Me.Controls.Add(Me.ckReggae)
@@ -329,10 +414,14 @@ Partial Class Form1
         Me.Controls.Add(Me.lblNum2)
         Me.Controls.Add(Me.lblNum1)
         Me.Controls.Add(Me.etiqueta)
+        Me.Controls.Add(Me.MenuStrip1)
+        Me.MainMenuStrip = Me.MenuStrip1
         Me.Name = "Form1"
         Me.Text = "Form1"
         Me.GroupBox1.ResumeLayout(False)
         Me.GroupBox1.PerformLayout()
+        Me.MenuStrip1.ResumeLayout(False)
+        Me.MenuStrip1.PerformLayout()
         Me.ResumeLayout(False)
         Me.PerformLayout()
 
@@ -365,4 +454,14 @@ Partial Class Form1
     Friend WithEvents ckReggae As CheckBox
     Friend WithEvents ckFunk As CheckBox
     Friend WithEvents btResponder As Button
+    Friend WithEvents btExecutar2 As Button
+    Friend WithEvents MenuStrip1 As MenuStrip
+    Friend WithEvents ArquivoToolStripMenuItem As ToolStripMenuItem
+    Friend WithEvents NovoToolStripMenuItem As ToolStripMenuItem
+    Friend WithEvents AbrirToolStripMenuItem As ToolStripMenuItem
+    Friend WithEvents Form2ToolStripMenuItem As ToolStripMenuItem
+    Friend WithEvents EncerrarToolStripMenuItem As ToolStripMenuItem
+    Friend WithEvents SairToolStripMenuItem As ToolStripMenuItem
+    Friend WithEvents Button5 As Button
+    Friend WithEvents Form3ToolStripMenuItem As ToolStripMenuItem
 End Class
