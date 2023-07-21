@@ -1,8 +1,10 @@
 {
   "version": 2,
-  "dgSpecHash": "YdFuvVlK7E67vqKz7WEu0KKmMJKVX+ss5MRtr2vl8tytMeFAU8MpWPPsdSo5S+3wwzunDb/2iv+PtyVwy0AZMQ==",
+  "dgSpecHash": "o7EE604io6abNVkp9vXtI1N7S97Ugvv3ukLkqjYf4qKR7+RWPxU6fIL7C6D3N0ioMlOlneC9s33x3FwLVfvdGg==",
   "success": true,
   "projectFilePath": "C:\\Users\\PC\\source\\repos\\aprendizagemvbnet\\aprendizagemvbnet\\aprendizagemvbnet.vbproj",
-  "expectedPackageFiles": [],
+  "expectedPackageFiles": [
+    "C:\\Users\\PC\\.nuget\\packages\\system.data.oledb\\7.0.0\\system.data.oledb.7.0.0.nupkg.sha512"
+  ],
   "logs": []
 }

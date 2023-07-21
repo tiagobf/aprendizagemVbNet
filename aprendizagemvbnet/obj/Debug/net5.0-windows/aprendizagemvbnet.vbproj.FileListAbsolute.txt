@@ -18,3 +18,8 @@ C:\Users\PC\source\repos\aprendizagemvbnet\aprendizagemvbnet\obj\Debug\net5.0-wi
 C:\Users\PC\source\repos\aprendizagemvbnet\aprendizagemvbnet\obj\Debug\net5.0-windows\aprendizagemvbnet.genruntimeconfig.cache
 C:\Users\PC\source\repos\aprendizagemvbnet\aprendizagemvbnet\obj\Debug\net5.0-windows\aprendizagemvbnet.Form2.resources
 C:\Users\PC\source\repos\aprendizagemvbnet\aprendizagemvbnet\obj\Debug\net5.0-windows\aprendizagemvbnet.Form3.resources
+C:\Users\PC\source\repos\aprendizagemvbnet\aprendizagemvbnet\obj\Debug\net5.0-windows\aprendizagemvbnet.Form4.resources
+C:\Users\PC\source\repos\aprendizagemvbnet\aprendizagemvbnet\obj\Debug\net5.0-windows\aprendizagemvbnet.Form5.resources
+C:\Users\PC\source\repos\aprendizagemvbnet\aprendizagemvbnet\bin\Debug\net5.0-windows\System.Data.OleDb.dll
+C:\Users\PC\source\repos\aprendizagemvbnet\aprendizagemvbnet\obj\Debug\net5.0-windows\aprendizagemvbnet.Form6.resources
+C:\Users\PC\source\repos\aprendizagemvbnet\aprendizagemvbnet\obj\Debug\net5.0-windows\aprendizagemvbnet.vbproj.CopyComplete

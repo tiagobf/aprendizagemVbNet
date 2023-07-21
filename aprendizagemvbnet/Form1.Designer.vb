@@ -56,9 +56,12 @@ Partial Class Form1
         Me.AbrirToolStripMenuItem = New System.Windows.Forms.ToolStripMenuItem()
         Me.Form2ToolStripMenuItem = New System.Windows.Forms.ToolStripMenuItem()
         Me.Form3ToolStripMenuItem = New System.Windows.Forms.ToolStripMenuItem()
+        Me.Form4validarEscritaSomenteLetrasToolStripMenuItem = New System.Windows.Forms.ToolStripMenuItem()
+        Me.Form5DataTableComComboBoxToolStripMenuItem = New System.Windows.Forms.ToolStripMenuItem()
         Me.EncerrarToolStripMenuItem = New System.Windows.Forms.ToolStripMenuItem()
         Me.SairToolStripMenuItem = New System.Windows.Forms.ToolStripMenuItem()
         Me.Button5 = New System.Windows.Forms.Button()
+        Me.Form6BaseDeDadosAccessToolStripMenuItem = New System.Windows.Forms.ToolStripMenuItem()
         Me.GroupBox1.SuspendLayout()
         Me.MenuStrip1.SuspendLayout()
         Me.SuspendLayout()
@@ -350,7 +353,7 @@ Partial Class Form1
         '
         'AbrirToolStripMenuItem
         '
-        Me.AbrirToolStripMenuItem.DropDownItems.AddRange(New System.Windows.Forms.ToolStripItem() {Me.Form2ToolStripMenuItem, Me.Form3ToolStripMenuItem})
+        Me.AbrirToolStripMenuItem.DropDownItems.AddRange(New System.Windows.Forms.ToolStripItem() {Me.Form2ToolStripMenuItem, Me.Form3ToolStripMenuItem, Me.Form4validarEscritaSomenteLetrasToolStripMenuItem, Me.Form5DataTableComComboBoxToolStripMenuItem, Me.Form6BaseDeDadosAccessToolStripMenuItem})
         Me.AbrirToolStripMenuItem.Name = "AbrirToolStripMenuItem"
         Me.AbrirToolStripMenuItem.Size = New System.Drawing.Size(224, 26)
         Me.AbrirToolStripMenuItem.Text = "A&brir"
@@ -358,14 +361,26 @@ Partial Class Form1
         'Form2ToolStripMenuItem
         '
         Me.Form2ToolStripMenuItem.Name = "Form2ToolStripMenuItem"
-        Me.Form2ToolStripMenuItem.Size = New System.Drawing.Size(251, 26)
+        Me.Form2ToolStripMenuItem.Size = New System.Drawing.Size(341, 26)
         Me.Form2ToolStripMenuItem.Text = "Form2"
         '
         'Form3ToolStripMenuItem
         '
         Me.Form3ToolStripMenuItem.Name = "Form3ToolStripMenuItem"
-        Me.Form3ToolStripMenuItem.Size = New System.Drawing.Size(251, 26)
+        Me.Form3ToolStripMenuItem.Size = New System.Drawing.Size(341, 26)
         Me.Form3ToolStripMenuItem.Text = "Form3 (Click e keypress)"
+        '
+        'Form4validarEscritaSomenteLetrasToolStripMenuItem
+        '
+        Me.Form4validarEscritaSomenteLetrasToolStripMenuItem.Name = "Form4validarEscritaSomenteLetrasToolStripMenuItem"
+        Me.Form4validarEscritaSomenteLetrasToolStripMenuItem.Size = New System.Drawing.Size(341, 26)
+        Me.Form4validarEscritaSomenteLetrasToolStripMenuItem.Text = "Form4 (validar escrita somente letras)"
+        '
+        'Form5DataTableComComboBoxToolStripMenuItem
+        '
+        Me.Form5DataTableComComboBoxToolStripMenuItem.Name = "Form5DataTableComComboBoxToolStripMenuItem"
+        Me.Form5DataTableComComboBoxToolStripMenuItem.Size = New System.Drawing.Size(341, 26)
+        Me.Form5DataTableComComboBoxToolStripMenuItem.Text = "Form5 (Data Table com comboBox)"
         '
         'EncerrarToolStripMenuItem
         '
@@ -387,6 +402,12 @@ Partial Class Form1
         Me.Button5.TabIndex = 17
         Me.Button5.Text = "Saudacao 2"
         Me.Button5.UseVisualStyleBackColor = True
+        '
+        'Form6BaseDeDadosAccessToolStripMenuItem
+        '
+        Me.Form6BaseDeDadosAccessToolStripMenuItem.Name = "Form6BaseDeDadosAccessToolStripMenuItem"
+        Me.Form6BaseDeDadosAccessToolStripMenuItem.Size = New System.Drawing.Size(341, 26)
+        Me.Form6BaseDeDadosAccessToolStripMenuItem.Text = "Form6 (Base de dados Access)"
         '
         'Form1
         '
@@ -464,4 +485,7 @@ Partial Class Form1
     Friend WithEvents SairToolStripMenuItem As ToolStripMenuItem
     Friend WithEvents Button5 As Button
     Friend WithEvents Form3ToolStripMenuItem As ToolStripMenuItem
+    Friend WithEvents Form4validarEscritaSomenteLetrasToolStripMenuItem As ToolStripMenuItem
+    Friend WithEvents Form5DataTableComComboBoxToolStripMenuItem As ToolStripMenuItem
+    Friend WithEvents Form6BaseDeDadosAccessToolStripMenuItem As ToolStripMenuItem
 End Class

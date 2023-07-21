@@ -291,6 +291,15 @@
         Form3.ShowDialog()
     End Sub
 
+    Private Sub Form4validarEscritaSomenteLetrasToolStripMenuItem_Click(sender As Object, e As EventArgs) Handles Form4validarEscritaSomenteLetrasToolStripMenuItem.Click
+        Form4.ShowDialog()
+    End Sub
 
+    Private Sub Form5DataTableComComboBoxToolStripMenuItem_Click(sender As Object, e As EventArgs) Handles Form5DataTableComComboBoxToolStripMenuItem.Click
+        Form5.ShowDialog()
+    End Sub
 
+    Private Sub Form6BaseDeDadosAccessToolStripMenuItem_Click(sender As Object, e As EventArgs) Handles Form6BaseDeDadosAccessToolStripMenuItem.Click
+        Form6.ShowDialog()
+    End Sub
 End Class
