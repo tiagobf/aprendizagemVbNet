@@ -8,10 +8,19 @@
     ".NETCoreApp,Version=v5.0": {
       "aprendizagemvbnet/1.0.0": {
         "dependencies": {
+          "Databasic.Core": "1.2.8",
           "System.Data.OleDb": "7.0.0"
         },
         "runtime": {
           "aprendizagemvbnet.dll": {}
+        }
+      },
+      "Databasic.Core/1.2.8": {
+        "runtime": {
+          "lib/net40/Databasic.dll": {
+            "assemblyVersion": "1.2.8.0",
+            "fileVersion": "1.2.8.0"
+          }
         }
       },
       "System.Data.OleDb/7.0.0": {
@@ -29,6 +38,13 @@
       "type": "project",
       "serviceable": false,
       "sha512": ""
+    },
+    "Databasic.Core/1.2.8": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-BLV9+xO3M8zSa6q66LBSDIk1UaJZFYlFqgWCFIyv9/KngOYJq5DE6KKOyMQocqhTUcwPUxW8ks1DFfzUWteHdA==",
+      "path": "databasic.core/1.2.8",
+      "hashPath": "databasic.core.1.2.8.nupkg.sha512"
     },
     "System.Data.OleDb/7.0.0": {
       "type": "package",

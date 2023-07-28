@@ -1,19 +1,22 @@
 ﻿Imports System.Data.OleDb
+Imports MySql.Data.MySqlClient
 
 Module funcoesdb
 
-    Dim filePath As String = "C:/Users/PC/source/repos/aprendizagemvbnet/aprendizagemvbnet/bin/Debug/net5.0-windows/codigofacilito.mdb"
+    ' Create a connection to the MySQL database
+    Dim connectionString As String = "server=localhost;database=mydb;user=myuser;password=mypassword"
+    Dim connection As New MySqlConnection(connectionString)
 
-    Dim connectionString As String = $"Provider=Microsoft.ACE.OLEDB.12.0;Data Source={filePath};"
-    Public conn As New OleDbConnection(connectionString)
 
-    Public Sub conectar()
+    Public Function conectar() As MySqlConnection
         Try
-            conn.Open()
+            Dim connectionString As String = "server=localhost;database=mydb;user=myuser;password=mypassword"
+            Dim connection As New MySqlConnection(connectionString)
+            Return connection
             MsgBox("Conectado com Exito")
         Catch ex As Exception
             MsgBox(ex.ToString)
         End Try
-    End Sub
+    End Function
 
 End Module
