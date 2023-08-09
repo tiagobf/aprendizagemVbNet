@@ -1,4 +1,4 @@
-﻿Imports Databasic
+Imports Databasic
 Imports MySql.Data.MySqlClient
 
 Public Class Form6
